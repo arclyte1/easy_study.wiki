@@ -1,4 +1,4 @@
-# Easy Study
+# Документация пользователя
 Для входа необходимо ввести почту и пароль, указанные при регистрации.<br/>
 <img src="https://sun9-83.userapi.com/impg/VA5AlEKxTb6K2RZMh5kyJwk1q8voE22sQZcBXA/8X8aHBJDwwo.jpg?size=720x1600&quality=95&sign=9e1ecb71ff86c6c6ba0581931b0ec85a&type=album" alt="drawing" width="250"/><br/>
 Для регистрации необходимо ввести валидную почту, имя пользователя, пароль, а также выбрать роль (студент или преподаватель)<br/>
