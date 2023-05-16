@@ -1,0 +1,3 @@
+Открываем проект в Android Studio, все зависимости сами скачаются.<br/>
+Совместимые версии Android API, Java и т.д. можно найти в [build.gradle](https://github.com/arclyte1/easy_study/blob/master/app/build.gradle) файле app модуля.<br/>
+Если хотите использовать свой бек, то вставляем базовую ссылку в BASE_URL в файле [Constants.kt](https://github.com/arclyte1/easy_study/blob/master/app/src/main/java/com/example/easy_study/common/Constants.kt)
